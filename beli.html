@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelian Berhasil</title>
+
+    <!-- Bootstrap -->
+   <link rel="stylesheet" href="bootsrap/bootstrap.min.css" />
+
+    <style>
+        body{
+            background: #f8f9fa;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .success-card{
+            max-width: 500px;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .success-icon{
+            font-size: 80px;
+            color: #198754;
+        }
+
+        .btn-home{
+            border-radius: 30px;
+            padding: 10px 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card success-card text-center p-4">
+        <div class="card-body">
+            <div class="success-icon mb-3">
+                ✔
+            </div>
+
+            <h2 class="fw-bold text-success">
+                Pembelian Berhasil!
+            </h2>
+
+            <p class="text-muted">
+                Terima kasih telah membeli produk kami.
+                Pesanan Anda sedang diproses dan akan segera tersedia.
+            </p>
+
+            <hr>
+
+            <div class="d-grid gap-2">
+                <a href="produk.html" class="btn btn-success btn-home">
+                    Kembali ke Produk
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/bootsrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
